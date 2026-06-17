@@ -1,0 +1,33 @@
+{
+  "name": "claude-desktop-pet",
+  "version": "1.0.0",
+  "description": "A cute desktop pet that lets you drag files for AI editing or click to chat with Claude Code",
+  "main": "main.js",
+  "scripts": {
+    "start": ".\\node_modules\\electron\\dist\\electron.exe .",
+    "build": "electron-builder --win portable",
+    "build:installer": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.claude.desktop-pet",
+    "productName": "Claude Desktop Pet",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "pet-renderer/**/*",
+      "chat-renderer/**/*",
+      "assets/**/*"
+    ],
+    "win": {
+      "target": ["portable", "nsis"],
+      "icon": "assets/pet-icon.png"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  }
+}

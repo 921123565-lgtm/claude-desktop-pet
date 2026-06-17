@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude Chat</title>
+  <link rel="stylesheet" href="/chat-renderer/chat.css">
+</head>
+<body>
+  <!-- Title Bar -->
+  <div id="title-bar">
+    <span id="title-text">🤖 Claude Code 对话</span>
+    <div id="title-buttons">
+      <button id="btn-close" title="关闭 (Esc)">✕</button>
+    </div>
+  </div>
+
+  <!-- Messages Area -->
+  <div id="messages-container">
+    <div id="messages">
+      <div class="message system">
+        <div class="message-content">
+          👋 你好！我是 Claude Code 桌面助手。<br>
+          你可以直接输入问题，或将文件拖到桌面宠物身上让我帮你分析。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Loading Indicator -->
+  <div id="loading" style="display:none;">
+    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+  </div>
+
+  <!-- Input Area -->
+  <div id="input-area">
+    <textarea id="input" placeholder="输入消息，Enter 发送，Shift+Enter 换行..." rows="1"></textarea>
+    <button id="btn-send" title="发送">▶</button>
+    <button id="btn-stop" title="停止生成" style="display:none;">■</button>
+  </div>
+
+  <script src="/chat-renderer/chat.js"></script>
+</body>
+</html>
